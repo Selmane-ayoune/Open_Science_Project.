@@ -14,213 +14,257 @@ Group: 18
 
 ⸻
 
-Reproducibility is a rule in science.
+Introduction
 
-This project looks at how reproducible the results from two labsre in the ASTER program.
+Reproducibility is a principle of scientific research. I am writing this report to describe how my group examined the reproducibility of results that were previously obtained by two laboratories in the ASTER program.
 
-The Northbridge Institute for Experimental Pharmacology and the Westhaven Centre for Scientific Reproducibility studied simulated cancer images, paying special attention to EpCAM expression.
+The Northbridge Institute for Experimental Pharmacology and the Westhaven Centre for Scientific Reproducibility both studied colorectal cancer (CRC) images that focused on EpCAM expression.
 
-We reexamined the images by ourselves using Fiji/ImageJ and Python, to check if the measurements stayed the same.
+Our group reanalyzed the images using Fiji/ImageJ. Python to see whether the reported measurements were consistent.
 
-All images and conditions are simulations for learning. They are not biological experiments.
+All of the images and experimental conditions are simulations; they do not reflect independent biological experiments.
 
 Scientific Objective
 
-Our main goal was to check the measurements and conclusions that both labs reported, on our own.
+The main objective of my work was to evaluate the measurements and conclusions that were reported by both laboratories.
 
-We focused on:
+I focused on:
 
-- EpCAM- staining area measured with immunohistochemistry (IHC).
+* EpCAM- staining area measured by immunohistochemistry (IHC).
 
-- Red fluorescence intensity measured with immunofluorescence (IF).
+* Red fluorescence intensity measured by immunofluorescence (IF).
 
-- Counts of live and dead cells before and after treatment.
+* Counts of dead cells before and after treatment.
 
-- Differences between the labs measurements and our independent results.
+* Differences between the laboratory measurements and my independent results.
 
-We wanted to find out which conclusions are backed by the data we had.
+I wanted to determine which scientific conclusions are supported by the data.
 
 Team Contributions
 
-We worked together to finish the project.
+The project was completed through work.
 
-Member 1: Selmane meriem imane 
+* Member 1: [. Actual contribution].
 
-Member 2: Ayoune bouchra
+* Member 2: [Name and actual contribution].
 
-Member 3: Bzzouh ikram
+* Member 3: [Name and actual contribution].
 
-Member 4: Abidi melissa lydia 
+* Member 4: [. Actual contribution].
 
-Our team did image analysis, data processing, statistical comparisons, made graphs and wrote the scientific report.
+The team contributed to image analysis, data processing, statistical comparisons, graphical representation and scientific documentation.
 
 Fiji/ImageJ Methodology
 
-We used Fiji/ImageJ to analyze the images on our own.
+Fiji/ImageJ was used to analyze the experimental images.
 
 Immunohistochemistry (IHC)
 
-We looked at nine images: three negatives, three positives and three treated.
+Nine images were analyzed: three controls, three positive samples and three treated samples.
 
-We measured the percentage of DAB- area (dab_area_pct) for each image.
+The percentage of DAB- area (dab_area_pct) was measured for each image.
 
 Immunofluorescence (IF)
 
-We studied three images for negative, positive and treated.
+Three images representing positive and treated conditions were analyzed.
 
-We measured the mean red‑channel intensity (mean_red) to see the EpCAM fluorescence.
+The mean red-channel intensity (mean_red) was measured to evaluate the EpCAM fluorescence signal.
 
 Live/Dead Cell Counting
 
-For BEFORE and AFTER images, we counted living cells and red dead cells separately.
+The BEFORE. After images were analyzed by counting green living cells and red dead cells separately.
 
-We noted the counts as live_count and dead_count.
+The measurements were recorded as live_count and dead_count.
 
-Apparent viability (% ) =
+Apparent viability was calculated using:
 
-\frac{Live cells}{Live. Dead cells}\times 100 = Before treatment: 93.51% cell viability.
-After treatment: 51.79% cell viability.
-Observed decrease: 41.72 percentage points.
-
-We saved the Fiji measurements and exports in the project results folder.
+viability (%) = [Live cells / ( cells + Dead cells)] × 100
 
 Data Cleaning and Quality Control
 
-We kept the measurements_raw.csv as the raw data.
+The original measurements_raw.csv file was preserved as the raw dataset.
 
-We used Python and Pandas to arrange and check the measurements.
+Python and Pandas were used to organize and inspect the measurements.
 
-The supplied consolidated measurements file was. The following quality‑control issues were identified:
+The quality-control inspection identified the issues:
 
-- A missing value for Northbridge IHC_NEG_02.
+* A missing value for the Northbridge IHC_NEG_02 measurement.
 
-- A Northbridge IHC_NEG_01 measurement – the same value 0.138 appears twice.
+* A duplicated Northbridge IHC_NEG_01 measurement, with the value 0.138 appearing
 
-- A Westhaven treated IHC value of 140%, which is beyond the valid 0–100% area range.
+* A Westhaven treated IHC value of 140 %, which's outside the valid 0–100 % range for a percentage of positive area.
 
-- Differences between the labs measurements.
+* Differences between measurements reported by the two laboratories.
 
-The file measurements_clean.csv is a working dataset, not fully validated.
+The supplied measurements_clean.csv file still contains these quality-control issues. Therefore, it should be considered a working dataset than a fully validated cleaned dataset.
 
-It still holds the missing value, duplicated entry and the odd 140% value.
+The missing value was not invented, the duplicated observation was. The suspicious value of 140 % was not silently corrected.
 
-These problems must stay noted. Should be fixed or removed only with a clear, justified rule before we claim a final clean set.
-
-We did not invent any missing value. We did not quietly correct the suspicious number.
+These issues must be. Handled using explicit and justified rules before the dataset can be considered fully cleaned.
 
 Results
 
 6.1 IHC Results
 
-Our Fiji analysis gave these DAB‑positive area numbers:
+The independent Fiji analysis produced the following mean DAB- area measurements:
 
-Condition Independent mean (%)
+| Condition | Independent mean (%)
 
-Negative 0.0013
+|-----------|----------------------|
 
-Positive 53.5670
+| Negative | 0.0013 |
 
-Treated 30.4387
+| Positive | 53.5670 |
 
-samples had much higher staining than negatives.
+| Treated | 30.4387 |
 
-Treated samples had a level.
+Positive samples showed higher staining than negative controls. Treated samples showed a staining level.
 
 6.2 Immunofluorescence Results
 
-Condition Independent mean red intensity
+| Condition | Independent mean red intensity |
 
-Negative 1.578
+|-----------|------------------------------|
 
-Positive 64.045
+| Negative | 1.578 |
 
-Treated 28.813
+| Positive | 64.045
 
-The fluorescence data showed the trend: highest in positives, moderate in treated.
+| Treated | 28.813 |
+
+The fluorescence measurements showed the signal in positive samples, followed by treated samples and negative controls.
 
 6.3 Cell Viability Results
 
-Condition Live cells  cells Apparent viability
+Apparent viability was calculated separately for BEFORE and AFTER conditions.
 
-Before 72 5 93.51%
+Before treatment:
 
-After 29 27 51.79%
+* cells = 72
 
-Our counts show lower apparent viability after treatment and more dead cells.
+* Dead cells = 5
 
-These counts come from images. Should not be taken as true biological replicate data.
+* Total cells = 77
+
+Viability = (72 / 77) × 100 = 93.51 %
+
+After treatment:
+
+* Live cells = 29
+
+* Dead cells = 27
+
+* Total cells = 56
+
+Viability = (29 / 56) × 100 = 51.79 %
+
+| Condition Live cells | Dead cells | cells | Apparent viability |
+
+|----------|------------|------------|------------|---------------------|
+
+| Before | 72 | 5 77 | 93.51 %
+
+| After | 29 | 27 | 56 | 51.79 % |
+
+The independent analysis revealed that apparent viability fell by forty-one point seven two percentage points after the treatment.
+
+These counts are image-based observations. Do not represent independent biological replicates.
 
 Comparison Between Laboratories
 
 7.1 IHC Comparison
 
-Condition Northbridge (%) Westhaven (%) Independent (%)
+Condition\tNorthbridge (%)\tWesthaven (%)\tIndependent (%)
 
-Negative 0.0693 0.0012 0.0013
+Negative\t0.0693\t0.0012\t0.0013
 
-Positive 66.6064 55.5091 53.5670
+Positive\t66.6064\t55.5091\t53.5670
 
-Treated 47.9796 52.4770* 30.4387
+Treated\t47.9796\t52.4770*\t30.4387
 
-The Westhaven treated mean contains the reported value of 140%. Because this value is outside the range for an area percentage, Westhaven treated mean is shown only to report the supplied summary and must not be interpreted as a validated estimate.
+The Westhaven treated mean contains a reported value of one hundred forty percent. Because this value lies outside the range for an area percentage, the mean must be interpreted with caution and must not be regarded as a validated estimate.
 
 7.2 IF Comparison
 
-Condition Northbridge Westhaven Independent
+Condition\tNorthbridge\tWesthaven\tIndependent
 
-Negative 1.5784 0.0000 1.578
+Negative\t1.5784\t0.0000\t1.578
 
-Positive 64.0450 135.5730 64.045
+Positive\t64.0450\t135.5730\t64.045
 
-Treated 28.8132 42.1931 28.813
+Treated\t28.8132\t42.1931\t28.813
 
-Measurements show differences between laboratories, in fluorescence intensity and treated IHC samples.
+The IF measurements show differences between laboratories, for positive samples and treated samples.
 
 7.3 Viability Comparison
 
-Condition Northbridge viability Westhaven apparent viability Independent apparent viability
+Apparent viability was calculated by using the dead cell counts reported by each laboratory and by the independent analysis.
 
-Before 86.05% 91.23% 93.51%
+Laboratory\tBefore treatment\tAfter treatment
 
-After 50.00% 50.91% 51.79%
+Northbridge\t86.05%\t50.00%
 
-Overall, results show agreement in some general trends, especially the decrease in apparent viability after treatment, but differences remain between quantitative measurements.
+Westhaven\t91.23%\t50.91%
+
+analysis\t93.51%\t51.79%
+
+The calculations were:
+
+Northbridge BEFORE: (37 / (37 + 6)) × 100 = 86.05%
+
+Northbridge AFTER: (29 / (29 + 29)) × 100 = 50.00%
+
+Westhaven BEFORE: (52 / (52 + 5)) × 100 = 91.23%
+
+Westhaven AFTER: (28 / (28 + 27)) × 100 = 50.91%
+
+Independent BEFORE: (72 / (72 + 5)) × 100 = 93.51%
+
+Independent AFTER: (29 / (29 + 27)) × 100 = 51.79%
+
+All three analyses show that apparent viability decreased after the treatment.
+
+Overall, the results show agreement in some trends but differences in the quantitative measurements.
 
 Graphical Representation
 
-Graphs were generated using Python to visualize the comparisons:
+Two graphs were generated using Python:
 
 IHC comparison: results/figures/ihc_comparison.png
 
 Viability comparison: results/figures/viability_comparison.png
 
-Graphs illustrate differences between laboratory measurements and independent results across conditions.
+The graphs illustrate the differences between laboratory measurements and the independent results across conditions.
 
 FAIR Evaluation
 
+The project was evaluated according to the FAIR principles:
+
 Findable: Project files are organized in a repository.
 
-Accessible: Project resources are intended to be accessible through the repository. Confirm the repository visibility and access settings before submission.
+Accessible: Project resources are intended to be accessible through GitHub. Repository visibility must be checked.
 
 Interoperable: Standard formats such as CSV, TIFF and Jupyter Notebook are used.
 
-Reusable: Documented methods, datasets, scripts and results can support verification.
+Reusable: Documented methods, datasets, scripts and results support verification.
 
-Incomplete metadata and differences in measurement documentation may limit reproducibility.
+However, incomplete metadata and differences in measurement documentation may limit reproducibility.
 
 Scientific Verdict
 
-Independent analysis supports EpCAM staining levels between negative and positive samples. Treated samples showed IHC and fluorescence measurements. Apparent viability was also lower after treatment.
+The independent analysis supports the presence of EpCAM staining levels between negative samples and positive samples.
 
-However, differences between laboratories, missing data, a duplicated measurement and a questionable reported value prevent us from claiming reproducibility.
+Treated samples showed IHC and fluorescence measurements. Apparent viability also decreased after the treatment, from ninety-three point five one percent before the treatment to fifty-one point eight nine percent after the treatment.
 
-Available evidence supports some experimental trends but does not establish that all laboratory measurements or conclusions are reliable.
+However, differences between laboratories, missing data, a duplicated measurement and a questionable reported value prevent me from claiming reproducibility.
+
+The available evidence supports some experimental trends but does not establish that all laboratory measurements or conclusions are reliable.
 
 Limitations
 
 Several limitations must be considered:
 
-The images are simulated materials.
+The imagesre simulated educational materials.
 
 The dataset contains a number of images.
 
@@ -240,26 +284,38 @@ Reproducibility
 
 The project workflow was organized using open-source tools:
 
-Fiji/ImageJ was used for image quantification.
+Fiji/ImageJ: Used for image quantification and measurement exports.
 
-Python and Pandas were used for data inspection organization and comparison.
+. Pandas: Used for data inspection organization and comparison.
 
-Jupyter Notebook / Google Colab was used to document and run the workflow.
-Fiji exports and visual evidence are stored in the results directory. Before submission, verify that every file named above is present, that the notebook runs from beginning to end and that the paths in this README match the repository structure.
-GitHub was used to organize and share the project files.
+Jupyter Notebook / Google Colab: Used for the workflow.
 
-The repository should contain the images, raw measurements, independent Fiji results, analysis notebook, working/consolidated dataset, comparison tables and graphical outputs.
+GitHub: Used to organize and share project files.
 
-Important project resources include:
+The project repository. Should include the following resources:
 
-measurements (measurements_raw.csv)
+Original educational images.
 
-Independent Fiji measurements
+Measurements_raw.csv
 
-Working/consolidated measurements (measurements_clean.csv)
+fiji_results.csv
 
-Comparison dataset and summary tables
+measurements_clean.csv
 
-IHC and viability graphs
+comparison_all.csv
 
-Analysis notebook
+ihc_summary.csv
+
+viability_summary.csv
+
+IHC and viability comparison graphs.
+
+Fiji measurement. Threshold images.
+
+Analysis notebook.
+
+The Fiji exports are organized into IHC, IF and viability results.
+
+The processed CSV files and graphs are stored in the results directory.
+
+For reproducibility, the notebook must be. Run in sequence, with its outputs saved. All file names and paths must be checked before submission.
