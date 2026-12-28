@@ -263,7 +263,3 @@ Comparison dataset and summary tables
 IHC and viability graphs
 
 Analysis notebook
-
-Fiji exports and visual evidence are stored in the results directory. Before submission, verify that every file named above is present, that the notebook runs from beginning to end and that the paths in this README match the repository structure.
-
-AI Use Disclosure
