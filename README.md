@@ -245,7 +245,7 @@ Fiji/ImageJ was used for image quantification.
 Python and Pandas were used for data inspection organization and comparison.
 
 Jupyter Notebook / Google Colab was used to document and run the workflow.
-
+Fiji exports and visual evidence are stored in the results directory. Before submission, verify that every file named above is present, that the notebook runs from beginning to end and that the paths in this README match the repository structure.
 GitHub was used to organize and share the project files.
 
 The repository should contain the images, raw measurements, independent Fiji results, analysis notebook, working/consolidated dataset, comparison tables and graphical outputs.
