@@ -44,13 +44,13 @@ Team Contributions
 
 The project was completed through work.
 
-* Member 1: [. Actual contribution].
+* Member 1: Selmane meriem imane
 
-* Member 2: [Name and actual contribution].
+* Member 2: Ayoune bouchra 
 
-* Member 3: [Name and actual contribution].
+* Member 3: Bzzouh ikram
 
-* Member 4: [. Actual contribution].
+* Member 4: Abidi melissa lydia
 
 The team contributed to image analysis, data processing, statistical comparisons, graphical representation and scientific documentation.
 
